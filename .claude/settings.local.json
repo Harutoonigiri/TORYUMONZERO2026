@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(python3 -c \"import sys; sys.path.insert\\(0, 'api'\\); import ast; ast.parse\\(open\\('api/main.py'\\).read\\(\\)\\); print\\('Python syntax OK'\\)\")",
+      "Bash(npm run:*)",
+      "Bash(gh auth:*)"
+    ]
+  }
+}
